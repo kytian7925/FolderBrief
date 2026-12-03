@@ -3,7 +3,7 @@ name: folderbrief
 description: Create a local folder handoff with citations to lines, pages, slides or spreadsheet cells. Use when a user wants an excerpt brief, a bundle of cited originals, or a check for notes that still quote an explicitly supplied old specification.
 license: Apache-2.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # FolderBrief

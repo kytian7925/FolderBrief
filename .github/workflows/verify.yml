@@ -31,7 +31,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m pip install --only-binary=:all: --no-deps --require-hashes -r tools/dependency-wheels.txt
+      - run: |
+          python -m pip install --only-binary=:all: --no-deps --require-hashes -r tools/dependency-wheels.txt
       - run: python -m unittest discover -s tests -v
       - run: python folderbrief --verify examples/交接範例.zip
 

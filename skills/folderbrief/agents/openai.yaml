@@ -1,0 +1,3 @@
+interface:
+  display_name: "FolderBrief"
+  short_description: "Pack local sources and find copied text from an old spec"

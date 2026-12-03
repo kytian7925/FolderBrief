@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Run the Git checkout from any working directory."""
+from pathlib import Path
+import sys
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "skills/folderbrief/scripts"))
+    from folderbrief import cli
+
+    sys.exit(cli())
